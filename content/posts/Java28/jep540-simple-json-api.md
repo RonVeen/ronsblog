@@ -1,6 +1,6 @@
 ---
 title: "JEP 540: Simple JSON API"
-date: "2026-11-18
+date: "2026-11-18"
 draft: false
 tags: ["Java", "Java 28", "JEP"]
 series: ["Java 28"]
