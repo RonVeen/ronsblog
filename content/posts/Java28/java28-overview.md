@@ -22,7 +22,7 @@ The Shenandoha Garbage Collector now uses the generational approach already know
 - **[JEP539 Strict Field initialization in the JVM](/posts/jep-539-strict-field-initialization-in-the-jvm-preview/)**
 Strictly-initialized fields must be initialized before they are read, offering stronger integrity guarantees.
 
-- **JEP504 Simple JSON API**
+- **[JEP504 Simple JSON API](/posts/jep540-simple-json-api/)**
 Exactly what the title says, a simple JSON API.
 
 - **JEP541 Deprecate the macOS/x64 Port for Remocal**

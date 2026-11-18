@@ -1,7 +1,7 @@
 ---
 title: "Java 27"
 description: "What will be in Java 27"
-weight: 60
+weight: 65
 cover:
   image: "/images/java27-series.png"
   alt: "Java 27 overview"
