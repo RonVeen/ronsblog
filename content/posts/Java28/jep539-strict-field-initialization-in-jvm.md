@@ -7,7 +7,7 @@ cover:
    image: "/images/jep539-strict-initialization-in-jvm.png"
    alt: "Strict Field Initialization in the JVM (Preview)"
 series: ["Java 28"]
-series_order: 2
+series_order: 100
 description: "How JDK 28's strict field initialization closes the gap between what a final field promises and what the JVM actually enforces."
 categories: ["ai", "java"]
 ---

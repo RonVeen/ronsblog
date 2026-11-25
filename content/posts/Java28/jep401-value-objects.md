@@ -4,7 +4,7 @@ date: "2026-09-22"
 draft: false
 tags: ["Java", "JEP", "JVM"]
 series: ["Java 28"]
-series_order: 3
+series_order: 95
 cover:
   image: "/images/jep401-value-objects.png"
   alt: "JEP 401: Value Objects (Preview)"

@@ -4,7 +4,7 @@ date: "2026-11-18"
 draft: false
 tags: ["Java", "Java 28", "JEP"]
 series: ["Java 28"]
-series_order: 5
+series_order: 85
 cover:
    image: "/images/jep540-simple-json-api.png"
    alt: "JEP 540: Simple JSON API"

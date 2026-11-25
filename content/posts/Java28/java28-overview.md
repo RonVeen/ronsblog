@@ -25,7 +25,7 @@ Strictly-initialized fields must be initialized before they are read, offering s
 - **[JEP504 Simple JSON API](/posts/jep540-simple-json-api/)**
 Exactly what the title says, a simple JSON API.
 
-- **JEP541 Deprecate the macOS/x64 Port for Remocal**
+- **[JEP541 Deprecate the macOS/x64 Port for Removal](/posts/jep541-deprecate-macox64-port-for-removal/)**
 Depricate the macOS Port so it can be removed in a future release.
 
 - **JEP 542 PEM Encodings of Cryptographic Objects**
