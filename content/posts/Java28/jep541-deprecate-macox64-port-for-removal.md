@@ -70,7 +70,3 @@ Even if you upgraded to an M-series MacBook years ago, x64 artifacts have a snea
 Every few releases, OpenJDK prunes an architecture whose hardware era has passed. We saw it with 32-bit Windows (`JEP 479` and `JEP 503`), Solaris and SPARC (`JEP 381`), and now Intel Macs (`JEP 541`). Dropping dead weight from HotSpot and the build system is exactly what frees up engineering bandwidth for the foundational features landing elsewhere in JDK 28, like Value Objects (`JEP 401`) and Ahead-of-Time Code Compilation (`JEP 544`).
 
 If you are still daily-driving an Intel Mac for Java development, consider JDK 28 your official countdown timer.
-
----
-
-Want me to export this to a `jep-541-deprecate-macos-x64.md` file, or are we ready to roll straight into **JEP 542: PEM Encodings of Cryptographic Objects**?
