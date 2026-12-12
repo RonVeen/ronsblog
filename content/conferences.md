@@ -1,7 +1,12 @@
 This is a list of the talks I've given, either at conferences, meetups or other events.
 
+## 2027
+
+- Devdays Europe, Riga, Latvia
+
 ## 2026
 
+- Rabobank, Utrecht, The Netherlands
 - XtremeJ, Online
 - We Are Developers World Conference, San Jose, Calefonira, USA
 - AI in Actie, Belastingdienst, The Netherlands

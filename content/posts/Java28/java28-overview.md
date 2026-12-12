@@ -10,7 +10,7 @@ cover:
   alt: "Java 28"
 ---
 
-## Java 28 is due to be launched in March 2027
+## Java 28 is due to be launched in March 2027, containing these 12 JEPs.
 
 - **[JEP 401 Value Objects](/posts/jep401-value-objects/)**   
 The very release of Project Valhalla deliverables, focussing on value class, i.e. classes without identify.     
@@ -36,7 +36,7 @@ Depricate the macOS Port so it can be removed in a future release.
 Another round of reviews for the PEM Encodings of Cryptographic Objects API. Nothing has changed from [the version in Java 27](/posts/java-27-jep-538-pem-encodings-of-cryptographic-objects-third-preview/).     
 
 
-- **JEP 543 Structured Concurrency**   
+- **[JEP 543 Structured Concurrency](/posts/jep543-structured-concurrency/)**   
 The final preview of Structured Concurrency before it becomes a permantent feature.   
 
 
