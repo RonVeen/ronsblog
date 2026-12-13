@@ -27,7 +27,7 @@ Sums up all the changes in this release, a summary of the articles below.
 [**JEP 523 G1 becomes the default GC everywhere**](/posts/jep523-g1-default-everywhere/)   
 Simplifies Java's garbage collection behavior by making the G1 Garbage Collector the default choice across all hardware, removing the old rule where small or single-core machines would automatically fall back to the Serial collector.
    
-[**JEP 527 Post-quantum Hybrid Key Exchange for TLS 1.3**](/posts/jep527-post-quantum-tlsjep527-post-quantum-tls/)   
+[**JEP 527 Post-quantum Hybrid Key Exchange for TLS 1.3**](/posts/java-27-part-2-jep-527-post-quantum-hybrid-key-exchange-for-tls-1.3/)   
 Introduces a hybrid key exchange for Java 27 that layers new quantum-resistant math (ML-KEM) on top of proven traditional encryption to ensure data remains secure.
    
 [**JEP 531 Lazy Constants**](/posts/jep531-lazy-constants/)   
@@ -45,10 +45,10 @@ After proving successful in production for the two releases, Compact Object Head
 [**JEP 536 JFR In-process Data Redaction**](/posts/jep536-jfr-in-process-data-redaction)
 Preventing sensitive data to be exposed in JFR recordings by redacting secrets from command-line arguments, environment variables, and system properties before they ever hit disk.
 
-[**JEP 537 Vector API, twelfth Incubator**](/posts/jep537-Vector-api)      
+[**JEP 537 Vector API, twelfth Incubator**](/posts/java-27-jep-537-vector-api-twelfth-incubator/)      
 Yet another round of review for the new Vector API, without any new features.
 
-[**JEP 538 PEM Encodings for Cryptographic Objects**](/posts/jep535-PEM-econding-of-cryptographic-objects)s      
+[**JEP 538 PEM Encodings for Cryptographic Objects**](/posts/java-27-jep-538-pem-encodings-of-cryptographic-objects-third-preview/)      
 Third preview for this API withou any new features.
 
 

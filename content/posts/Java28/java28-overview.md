@@ -12,7 +12,7 @@ cover:
 
 ## Java 28 is due to be launched in March 2027, containing these 12 JEPs.
 
-- **[JEP 401 Value Objects](/posts/jep401-value-objects/)**   
+- [**JEP 401 Value Objects**](/posts/jep-401-value-objects-preview/)   
 The very release of Project Valhalla deliverables, focussing on value class, i.e. classes without identify.     
 
 
@@ -24,19 +24,19 @@ The Shenandoha Garbage Collector now uses the generational approach already know
 Strictly-initialized fields must be initialized before they are read, offering stronger integrity guarantees.     
 
 
-- **[JEP504 Simple JSON API](/posts/jep540-simple-json-api/)**   
+- **[JEP504 Simple JSON API](/posts/jep-540-simple-json-api)**   
 Exactly what the title says, a simple JSON API.   
 
 
-- **[JEP541 Deprecate the macOS/x64 Port for Removal](/posts/jep541-deprecate-macox64-port-for-removal/)**   
+- **[JEP541 Deprecate the macOS/x64 Port for Removal](/posts/jep-541-deprecate-the-macos/x64-port-for-removal/)**   
 Depricate the macOS Port so it can be removed in a future release.     
 
 
-- **[JEP 542 PEM Encodings of Cryptographic Objects](/posts/jep542-pem-encodings-of-cryptographical-objects/)**   
+- **[JEP 542 PEM Encodings of Cryptographic Objects](/posts/jep-542-pem-encodings-of-cryptographic-objects/)**   
 Another round of reviews for the PEM Encodings of Cryptographic Objects API. Nothing has changed from [the version in Java 27](/posts/java-27-jep-538-pem-encodings-of-cryptographic-objects-third-preview/).     
 
 
-- **[JEP 543 Structured Concurrency](/posts/jep543-structured-concurrency/)**   
+- **[JEP 543 Structured Concurrency](/posts/jep-543-structured-concurrency/)**   
 The final preview of Structured Concurrency before it becomes a permantent feature.   
 
 
