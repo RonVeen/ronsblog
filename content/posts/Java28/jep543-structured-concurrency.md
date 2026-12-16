@@ -4,7 +4,7 @@ date: "2026-12-12"
 draft: false
 tags: ["Java", "Java 28", "JEP", "Concurrency", "structured concurrency", "Virtual Threads"]
 series: ["Java 28"]
-series_order: 8
+series_order: 80
 cover:
    image: "/images/jep543-structured-concurrency.png"
    alt: "JEP 543: Structured Concurrency"

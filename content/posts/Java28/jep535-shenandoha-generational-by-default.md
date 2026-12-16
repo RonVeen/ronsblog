@@ -4,7 +4,7 @@ date: "2026-11-11"
 draft: false
 tags: ["Java", "Java 28", "Shenandoah", "GC", "JVM"]
 series: ["Java 28"]
-series_order: 90
+series_order: 30
 cover:
   image: "/images/jep535-shenandoha-generational-by-default.png"
   alt: "Java 28"

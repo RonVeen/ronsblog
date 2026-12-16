@@ -4,7 +4,7 @@ date: 2026-09-13
 draft: false
 tags: ["Java", "Java 28"]
 series: ["Java 28"]
-series_order: 1
+series_order: 10
 cover:
   image: "/images/java28-series.png"
   alt: "Java 28"

@@ -4,7 +4,7 @@ date: "2026-12-09"
 draft: false
 tags: ["Java", "Java 28", "JEP", "Security"]
 series: ["Java 28"]
-series_order: 7
+series_order: 70
 cover:
    image: "/images/jep542-pem-encodings-of-cryptographical-objects.png"
    alt: "JEP 542: PEM Encodings of Cryptographic Objects"

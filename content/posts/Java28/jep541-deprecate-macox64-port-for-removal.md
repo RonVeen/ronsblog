@@ -4,7 +4,7 @@ date: "2026-11-25"
 draft: false
 tags: ["Java", "Java 28", "JEP", "macOS"]
 series: ["Java 28"]
-series_order: 80
+series_order: 60
 cover:
   image: "/images/jep541-deprecate-macox64-port-for-removal.png"
   alt: "JEP 541: Deprecate the macOS/x64 Port for Removal"
